@@ -1,0 +1,32 @@
+{
+  "recibidas": 49676,
+  "clave_invalida": 0,
+  "lluvia_negativa": 0,
+  "temperatura_fuera_rango": 0,
+  "repetidas": 0,
+  "filas_en_conflicto": 0,
+  "sin_temperatura": 0,
+  "sin_precipitacion": 0,
+  "aceptadas": 49676,
+  "fechas_ausentes": 0,
+  "fechas_ajenas": 0,
+  "memoria_original": 6470431,
+  "memoria_final": 1491822,
+  "bytes_csv": 2855518,
+  "bytes_parquet": 240242,
+  "origen": {
+    "Piura": "2026-12-19T16:03:06.557185+00:00",
+    "Chiclayo": "2026-12-19T16:03:14.973206+00:00",
+    "Trujillo": "2026-12-19T16:03:24.888470+00:00",
+    "Lima": "2026-12-19T16:03:26.753784+00:00"
+  },
+  "sha256": {
+    "Chiclayo.json": "d40415fb400d8f206fd1e0eb367c023b63c0c6264112003f9da1c55394ff7d96",
+    "Lima.json": "d8c318daecb33183d4f38edd34400ede4ad941b2101ac9b9eb4830f5f541d0e9",
+    "Piura.json": "b3661de100fd10bcfc306319f2d72687e9535823f7387dfbd1e5da1af8995e0a",
+    "Trujillo.json": "d2d0d2790b2b9151dbc7e9ea4b25a5e680cd3eca809bdef80aa343f9c24fa8a6",
+    "enfen.csv": "0150a2fca414fd7e2a9c9f9f4cd61779f24b6db4289283e770a13d2658109ddf",
+    "clima.csv": "93c551469e64d9c11faa6f187f0cf5860be93a3498c4f0f101dc1446b3b6e444",
+    "clima.parquet": "6447b0b8da86fd21f3ed3808c9241fa1a8cf4718da403343940cc9aff875e4a1"
+  }
+}
